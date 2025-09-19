@@ -1,0 +1,35 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+98
+'señor usuario bienvenido al sistema que permite convertir los grados celcius a grados fahrenheit'
+6
+2
+7
+celcius
+1
+0
+10
+fahrenheit
+1
+0
+5
+1
+7
+celcius
+6
+1
+10
+fahrenheit
+14
+celcius*9/5+32
+4
+1
+73
+'los grados celcius convertidos a grados fahrenheit son ',fahrenheit,'°f'
+1
